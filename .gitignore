@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+surveillance_logs/
+alerts/
+
+# Models (optional if large)
+*.pt
+*.onnx
+
+# System files
+*.log
+
+# MediaPipe / Torch junk (IMPORTANT)
+venv/Lib/site-packages/
